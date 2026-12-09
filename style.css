@@ -1,0 +1,52 @@
+
+body {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb4RDz5hUg9iEsNHvVr5doau23eOcX5TTcyU7O4vrd_Q&s=10");
+}
+
+.wordss {
+    text-align: center;
+    color: white;
+    font-size: 41px;
+    position: fixed;
+    bottom: 40px;
+}
+
+.words {
+    text-align: center;
+    color: rgb(153, 195, 227);
+    background-color: lightcyan;
+    font-size: 41px;
+    position: fixed;
+    bottom: 400px;
+    left: 20px;
+}
+
+#evelynnn {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  transition: 0.3s;
+}
+
+#fish {
+  font-size: 60px;
+  position: absolute;
+  left: 300px;
+  top: 200px;
+}
+
+#button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: white;
+  color: blue;
+  padding: 12px;
+  border-radius: 15px;
+  font-size: 20px;
+  border: none;
+}
