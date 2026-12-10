@@ -13,7 +13,7 @@ document.onkeydown = function(e) {
   if (x < 0) x = 0;
   if (y < 0) y = 0;
   if (x > 500) x = 800;
-  if (y > 400) y = 560;
+  if (y > 400) y = 500;
 
   evelynnn.style.left = x + "px";
   evelynnn.style.top = y + "px";
