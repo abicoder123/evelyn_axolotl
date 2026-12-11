@@ -24,9 +24,8 @@ document.onkeydown = function(e) {
   if (a.right > b.left && a.left < b.right &&
       a.bottom > b.top && a.top < b.bottom) {
 
-    fish.style.left = Math.random() * 500 + "px";
-    fish.style.top = Math.random() * 400 + "px";
+    fish.style.left = Math.random() * (window.innerWidth - fish.offsetWidth) + "px";
+    fish.style.top = Math.random() * (window.innerHeight - fish.offsetHeight) + "px";
   }
 };
-
 
