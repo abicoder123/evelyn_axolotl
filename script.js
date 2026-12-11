@@ -12,8 +12,8 @@ document.onkeydown = function(e) {
 
   if (x < 0) x = 0;
   if (y < 0) y = 0;
-  if (x > 500) x = 800;
-  if (y > 400) y = 500;
+  if (x > window.innerWidth - evelynnn.offsetWidth) x = window.innerWidth - evelynnn.offsetWidth;
+  if (y > window.innerHeight - evelynnn.offsetHeight) y = window.innerHeight - evelynnn.offsetHeight;
 
   evelynnn.style.left = x + "px";
   evelynnn.style.top = y + "px";
@@ -28,4 +28,3 @@ document.onkeydown = function(e) {
     fish.style.top = Math.random() * (window.innerHeight - fish.offsetHeight) + "px";
   }
 };
-
